@@ -1,7 +1,8 @@
 // @vitest-environment jsdom
-import { cleanup, render, screen } from "@testing-library/react";
+import { cleanup, render, screen, within } from "@testing-library/react";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
 
+import { techStack } from "#/lib/techStack";
 import { CvHeader } from "./CvHeader";
 
 describe("CvHeader", () => {
@@ -24,6 +25,15 @@ describe("CvHeader", () => {
 		const link = screen.getByRole("link", { name: "github.com/friendywill" });
 
 		expect(link.hasAttribute("download")).toBe(false);
+	});
+
+	it("names every logo in the tech stack", () => {
+		const list = within(screen.getByRole("region", { name: "Tech stack" }));
+
+		for (const { name } of techStack) {
+			expect(list.getByText(name, { selector: "span" })).toBeTruthy();
+			expect(list.getByText(name, { selector: "title" })).toBeTruthy();
+		}
 	});
 
 	it("links to sections and marks the current one", () => {

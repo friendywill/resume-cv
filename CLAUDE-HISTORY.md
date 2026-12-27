@@ -293,3 +293,49 @@ following:
 ### Response summary
 
 - Committed the PDF link fix and markdown download changes to `main`.
+
+### Prompt
+
+> Let's add a small section under the table of contents with logo's for my tech
+> stack/tech skills.
+
+### Response summary
+
+- Added `TechStack`, a row of logos for the skills in `RESUME.md` with the same
+  hover glow. Azure, AWS and C# are left out, as the icon package lacks them.
+
+### Prompt
+
+> Let's also add a burger icon for when in a mobile view for the contents. You can
+> optimize the spacing on short screens for the icons, lets change the order of
+> icons, Kubernetes first, add Azure DevOps in next, then digital ocean, then the
+> Azure logo, remove github actions, then linux, then git, then python, then the
+> rest of the icons, remove the java icon, let's add some other observiability
+> logs, just grafana, alert manager, promethueus, and loki
+
+### Response summary
+
+- Added `MobileContents`, a menu button with the table of contents on screens
+  without the side column. Both share the new `ContentsList`.
+- Tightened the side column in short windows, so it fits without scrolling.
+- Reordered the tech stack and added Azure DevOps, Azure, Grafana, Prometheus
+  and Loki. Alertmanager shares the Prometheus logo, as it has none of its own.
+
+### Prompt
+
+> Let's add the AWS logo to my tech stack, also add Tailscale, netbird and
+> pangolin.
+
+### Response summary
+
+- Added AWS, Tailscale, NetBird and Pangolin to the tech stack, and widened the
+  list on desktop so that it stays at two rows.
+
+### Prompt
+
+> Let's also add docker and hyper v to my tech stack
+
+### Response summary
+
+- Added Docker and Hyper-V to the tech stack, and laid the logos out in a grid
+  on desktop so that they stay at two rows.

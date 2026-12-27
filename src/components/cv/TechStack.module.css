@@ -1,0 +1,4 @@
+.icons {
+	--icon-color: var(--color-text-muted);
+	--icon-glow-color: var(--color-accent);
+}

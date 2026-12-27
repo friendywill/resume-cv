@@ -1,4 +1,5 @@
 import { TableOfContents } from "#/components/cv/TableOfContents";
+import { TechStack } from "#/components/cv/TechStack";
 import { DownloadIcon } from "#/components/icons/download";
 import glow from "#/components/ui/Glow.module.css";
 import { GlowIcon } from "#/components/ui/GlowIcon";
@@ -16,19 +17,19 @@ export function CvHeader({ sections }: CvHeaderProps) {
 	return (
 		<header
 			data-glow
-			className={`${glow.dividerBottom} no-print relative border-b border-border pt-12 md:pt-16 lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:gap-8 lg:overflow-y-auto lg:border-b-0 lg:-mx-3 lg:px-3 lg:py-20 lg:before:hidden`}
+			className={`${glow.dividerBottom} no-print relative border-b border-border pt-20 lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:gap-8 lg:overflow-y-auto lg:border-b-0 lg:-mx-3 lg:px-3 lg:py-20 lg:before:hidden short:gap-5 short:py-6`}
 		>
-			<div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between lg:flex-col lg:items-start">
+			<div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between lg:flex-col lg:items-start short:gap-5">
 				<div>
 					<h1
 						data-glow="near"
-						className={`${textGlow.text} text-5xl font-bold tracking-tight text-balance md:text-6xl lg:text-5xl`}
+						className={`${textGlow.text} text-5xl font-bold tracking-tight text-balance md:text-6xl lg:text-5xl short:text-4xl`}
 					>
 						{resumeName}
 					</h1>
 					<p
 						data-glow="near"
-						className={`${textGlow.text} mt-3 text-lg text-text-muted`}
+						className={`${textGlow.text} mt-3 text-lg text-text-muted short:mt-1 short:text-base`}
 					>
 						{resumeTitle}
 					</p>
@@ -59,6 +60,7 @@ export function CvHeader({ sections }: CvHeaderProps) {
 				</div>
 			</div>
 			<TableOfContents sections={sections} />
+			<TechStack />
 			<nav
 				aria-label="Contact"
 				data-glow
@@ -73,7 +75,7 @@ export function CvHeader({ sections }: CvHeaderProps) {
 								<a
 									href={href}
 									data-glow="near"
-									className={`${textGlow.group} group flex min-h-11 w-fit items-center gap-2.5 text-sm font-medium lg:min-h-9`}
+									className={`${textGlow.group} group flex min-h-11 w-fit items-center gap-2.5 text-sm font-medium lg:min-h-9 short:min-h-7`}
 									rel={isExternal ? "noopener noreferrer" : undefined}
 									target={isExternal ? "_blank" : undefined}
 								>

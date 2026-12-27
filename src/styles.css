@@ -2,6 +2,9 @@
 @import "tailwindcss";
 @plugin "@tailwindcss/typography";
 
+/* Desktop windows too short for the side column at its normal spacing. */
+@custom-variant short (@media (width >= 64rem) and (height < 56rem));
+
 /* Declared as theme tokens so Tailwind generates utilities such as bg-surface. */
 @theme {
 	--color-bg: #eef3fd;
