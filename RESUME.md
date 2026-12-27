@@ -88,7 +88,7 @@ In 2022, I got my first job in my career at GI.
 
 I am a dog Dad to two Jack Russell Terriers, alongside the dog Mum (fiancée).
 One is named Crumpet who is three years old, and the other is Petal who is
-7 years old. Both are certainly unique in there own ways, but they both get
+7 years old. Both are certainly unique in their own ways, but they both get
 unbelievably and almost unnecessarily energetic about treats, walks, pats,
 other dogs, and other people.
 
