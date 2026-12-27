@@ -78,3 +78,29 @@ following:
 ### Response summary
 
 - Re-ran all checks, then committed the staged changes to `feat/pdf-export`.
+
+### Prompt
+
+> Let's take a look at some better designs for my resume website, take a look
+> and redesign it with the same or similar colour scheme.
+>
+> Try to make the layout of the links at the top look better.
+
+### Response summary
+
+- Redesigned the header: larger name, downloads as buttons, and contact links
+  in their own row (stacked on mobile).
+- Split `RESUME.md` into sections with `src/lib/resumeSections.ts`, rendered by
+  a new `CvSection` with headings in a sticky side column on desktop.
+- Moved colours to Tailwind theme tokens, replacing inline styles, and used a
+  lighter accent blue in dark mode for readable contrast.
+- Fixed the "Engieer" typo in the title, which also appeared in the PDF.
+- Added tests for the section parser.
+
+### Prompt
+
+> Yep commit the changes
+
+### Response summary
+
+- Committed the redesign to `feat/redesign`.
