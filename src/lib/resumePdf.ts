@@ -6,24 +6,32 @@ import type {
 	TDocumentDefinitions,
 } from "pdfmake/interfaces";
 
-import {
-	email,
-	github,
-	linkedIn,
-	resumeName,
-	resumeTitle,
-	siteOrigin,
-} from "./contact";
+import { contactDetails, resumeName, resumeTitle, siteOrigin } from "./contact";
 
 const accentColor = "#2563eb";
 const mutedColor = "#64748b";
 const borderColor = "#e2e8f0";
 const contentWidth = 495;
+/** Longer links might not fit on one line, so they have to wrap. */
+const maxUnbrokenLinkLength = 80;
 
 type InlineStyle = Pick<
 	ContentText,
-	"bold" | "italics" | "link" | "color" | "decoration"
+	"bold" | "italics" | "link" | "color" | "decoration" | "noWrap"
 >;
+
+/**
+ * pdfmake splits text wherever a line could break, such as at spaces and
+ * slashes, and makes every piece a separate link. Preventing breaks keeps a
+ * link in one piece, so that hovering it highlights all of it.
+ */
+function createLinkStyle(label: string, href: string): InlineStyle {
+	return {
+		link: href,
+		color: accentColor,
+		noWrap: label.length <= maxUnbrokenLinkLength,
+	};
+}
 
 // `Token` includes a catch-all for marked extensions, which are not used here.
 function toMarkedTokens(tokens: Token[] | undefined): MarkedToken[] {
@@ -56,8 +64,7 @@ function renderInline(
 			case "link":
 				return renderInline(token.tokens, {
 					...style,
-					link: new URL(token.href, siteOrigin).href,
-					color: accentColor,
+					...createLinkStyle(token.text, new URL(token.href, siteOrigin).href),
 				});
 			default:
 				return failOnUnsupported(token);
@@ -102,10 +109,10 @@ function renderBlocks(tokens: Token[]): Content[] {
 }
 
 function renderHeader(): Content[] {
-	const links = [email, github, linkedIn].flatMap(
+	const links = contactDetails.flatMap(
 		({ label, href }, index): ContentText[] => [
 			...(index > 0 ? [{ text: "  |  ", color: mutedColor }] : []),
-			{ text: label, link: href, color: accentColor },
+			{ text: label, ...createLinkStyle(label, href) },
 		],
 	);
 

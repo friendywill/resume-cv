@@ -15,8 +15,9 @@ To build this application for production:
 bun --bun run build
 ```
 
-Both builds and the dev server publish `RESUME.md` at `/RESUME.md`, and a PDF
-generated from it at `/resume.pdf`. Markdown the PDF generator does not support
+Both builds and the dev server publish `RESUME.md` at `/RESUME.md`, with job
+titles and contact links added from `src/lib/contact.ts`, and a PDF generated
+from it at `/resume.pdf`. Markdown the PDF generator does not support
 (such as tables and images) fails the build; add support for it in
 `src/lib/resumePdf.ts`.
 

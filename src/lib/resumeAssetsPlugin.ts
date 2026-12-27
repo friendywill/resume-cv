@@ -2,6 +2,7 @@ import { readFile } from "node:fs/promises";
 import { resolve } from "node:path";
 import type { Plugin } from "vite";
 
+import { createResumeMarkdown } from "./resumeMarkdown";
 import { generateResumePdf } from "./resumePdf";
 
 /**
@@ -33,7 +34,7 @@ export function resumeAssets(): Plugin {
 				readFile(resumePath, "utf8")
 					.then((markdown) => {
 						res.setHeader("Content-Type", "text/markdown; charset=utf-8");
-						res.end(markdown);
+						res.end(createResumeMarkdown(markdown));
 					})
 					.catch(next);
 			});
@@ -43,7 +44,7 @@ export function resumeAssets(): Plugin {
 			this.emitFile({
 				type: "asset",
 				fileName: "RESUME.md",
-				source: markdown,
+				source: createResumeMarkdown(markdown),
 			});
 			this.emitFile({
 				type: "asset",

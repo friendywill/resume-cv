@@ -44,6 +44,18 @@ describe("createResumeDefinition", () => {
 });
 
 describe("generateResumePdf", () => {
+	it("keeps links with spaces and slashes in one piece", async () => {
+		const pdf = await generateResumePdf(
+			"- [A long / spaced link](https://example.com/a)",
+		);
+		const countLinks = (url: string) =>
+			pdf.toString("latin1").split(`/URI (${url})`).length - 1;
+
+		expect(countLinks("https://example.com/a")).toBe(1);
+		expect(countLinks("https://github.com/friendywill")).toBe(1);
+		expect(countLinks("https://www.linkedin.com/in/friendywill/")).toBe(1);
+	});
+
 	it("generates a PDF from the real resume", async () => {
 		const pdf = await generateResumePdf(await readFile("RESUME.md", "utf8"));
 

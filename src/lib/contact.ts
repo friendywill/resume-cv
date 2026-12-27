@@ -3,8 +3,8 @@ export const resumeName = "William Friend";
 export const resumeTitle =
 	"DevOps Engineer | Systems Administrator | Software Engineer";
 
-// PDF readers cannot resolve site-relative links, so the PDF makes them
-// absolute using this origin. The website itself keeps using local routes.
+// Site-relative links do not work in downloaded files, so the PDF and markdown
+// downloads make them absolute using this origin. The website itself keeps using local routes.
 export const siteOrigin = "https://will.friendy.dev";
 
 export const email = {
@@ -21,3 +21,5 @@ export const linkedIn = {
 	label: "linkedin.com/in/friendywill",
 	href: "https://www.linkedin.com/in/friendywill/",
 };
+
+export const contactDetails = [email, github, linkedIn];

@@ -262,3 +262,34 @@ following:
 
 - Committed the layout and hover effects to `feat/redesign`, without the new
   icons in `public/`.
+
+### Prompt
+
+> The dissapearing text is gone, it seems the generated pdf has an issue where on
+> slashes (/), the hover over that text is broken up by each slash, same with
+> spaces in the certification bullet points but where the spaces cause this
+> separation. Let's also add my name, social links and job titles to the
+> markdown download.
+
+### Response summary
+
+- Kept each PDF link in one piece; `pdfmake` was splitting them at spaces and
+  slashes.
+- Added `createResumeMarkdown`, which puts the job titles and contact links
+  below the name in the markdown download.
+
+### Prompt
+
+> Fix the TAFE link
+
+### Response summary
+
+- Made site-relative links absolute in the markdown download.
+
+### Prompt
+
+> Let's commit
+
+### Response summary
+
+- Committed the PDF link fix and markdown download changes to `main`.
