@@ -36,6 +36,7 @@ export function CvHeader() {
 								link.href.startsWith("http") ? "noopener noreferrer" : undefined
 							}
 							target={link.href.startsWith("http") ? "_blank" : undefined}
+							download={link.isDownload}
 						>
 							<link.Icon size={14} aria-hidden="true" />
 							<span>{link.label}</span>

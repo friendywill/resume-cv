@@ -55,3 +55,26 @@ following:
 - Applied Biome's safe fixes: `import type`, import order, and formatting.
 - Ran ESLint from outside the repository, as the project uses Biome. It
   reported no errors, and no dependency was added.
+
+### Prompt
+
+> Lets add a feature which allows PDF generation of the markdown file. Also,
+> add a link which allow's downloading the RESUME.md file.
+
+### Response summary
+
+- Added `src/lib/resumePdf.ts`, which converts the markdown to a PDF using
+  `pdfmake` (a dev dependency, so it is not in the client bundle).
+- Added `src/lib/resumeAssetsPlugin.ts`, a Vite plugin that emits
+  `/resume.pdf` and `/RESUME.md` at build time and serves both in dev.
+- Added a "Download Markdown" link, and made both file links downloads.
+- Moved contact details to `src/lib/contact.ts`, shared by site and PDF.
+- Added tests for the PDF generator and the header links.
+
+### Prompt
+
+> Generate a commit to reflect the changes
+
+### Response summary
+
+- Re-ran all checks, then committed the staged changes to `feat/pdf-export`.

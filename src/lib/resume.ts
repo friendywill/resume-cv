@@ -1,41 +1,37 @@
 import {
 	SiFiles,
 	SiGithub,
+	SiMarkdown,
 	SiProtonmail,
 } from "@icons-pack/react-simple-icons";
 
 import { LinkedInIcon } from "#/components/icons/linkedin";
+import { email, github, linkedIn } from "#/lib/contact";
 import type { CustomIconType } from "#/types/icon";
+
+export { resumeName, resumeTitle } from "#/lib/contact";
 
 export type ContactLink = {
 	label: string;
 	href: string;
 	Icon: CustomIconType;
+	isDownload?: boolean;
 };
 
-export const resumeName = "William Friend";
-export const resumeTitle =
-	"IT Support Officer & System Administrator | Software Engineer";
-
 export const contactLinks: ContactLink[] = [
-	{
-		label: "will@friendy.dev",
-		href: "mailto:will@friendy.dev",
-		Icon: SiProtonmail,
-	},
-	{
-		label: "github.com/friendywill",
-		href: "https://github.com/friendywill",
-		Icon: SiGithub,
-	},
-	{
-		label: "linkedin.com/in/friendywill",
-		href: "https://www.linkedin.com/in/friendywill/",
-		Icon: LinkedInIcon,
-	},
+	{ ...email, Icon: SiProtonmail },
+	{ ...github, Icon: SiGithub },
+	{ ...linkedIn, Icon: LinkedInIcon },
 	{
 		label: "Download PDF",
 		href: "/resume.pdf",
 		Icon: SiFiles,
+		isDownload: true,
+	},
+	{
+		label: "Download Markdown",
+		href: "/RESUME.md",
+		Icon: SiMarkdown,
+		isDownload: true,
 	},
 ];

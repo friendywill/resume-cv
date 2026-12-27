@@ -54,7 +54,7 @@ and fresh environment.
 
 ### KFC Restaurant Belconnen — 2021–2022
 
-**Shift Supervisor**
+#### Shift Supervisor
 
 - Leadership role
 - Administration

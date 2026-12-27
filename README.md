@@ -15,9 +15,15 @@ To build this application for production:
 bun --bun run build
 ```
 
+Both builds and the dev server publish `RESUME.md` at `/RESUME.md`, and a PDF
+generated from it at `/resume.pdf`. Markdown the PDF generator does not support
+(such as tables and images) fails the build; add support for it in
+`src/lib/resumePdf.ts`.
+
 ## Testing
 
-This project uses [Vitest](https://vitest.dev/) for testing. You can run the tests with:
+This project uses [Vitest](https://vitest.dev/) for testing. You can run the
+tests with:
 
 ```bash
 bun --bun run test
@@ -29,8 +35,8 @@ This project uses [Tailwind CSS](https://tailwindcss.com/) for styling.
 
 ## Linting & Formatting
 
-This project uses [Biome](https://biomejs.dev/) for linting and formatting. The following scripts are
-available:
+This project uses [Biome](https://biomejs.dev/) for linting and formatting. The
+following scripts are available:
 
 ```bash
 bun --bun run lint
@@ -40,20 +46,23 @@ bun --bun run check
 
 ## Routing
 
-This project uses [TanStack Router](https://tanstack.com/router) with file-based routing. Routes are managed
-as files in `src/routes`.
+This project uses [TanStack Router](https://tanstack.com/router) with
+file-based routing. Routes are managed as files in `src/routes`.
 
 ### Adding A Route
 
-To add a new route to your application just add a new file in the `./src/routes` directory.
+To add a new route to your application just add a new file in the
+`./src/routes` directory.
 
 TanStack will automatically generate the content of the route file for you.
 
-Now that you have two routes you can use a `Link` component to navigate between them.
+Now that you have two routes you can use a `Link` component to navigate between
+them.
 
 ### Adding Links
 
-To use SPA (Single Page Application) navigation you will need to import the `Link` component from `@tanstack/react-router`.
+To use SPA (Single Page Application) navigation you will need to import the
+`Link` component from `@tanstack/react-router`.
 
 ```tsx
 import { Link } from "@tanstack/react-router";
@@ -71,7 +80,10 @@ More information on the `Link` component can be found in the [Link documentation
 
 ### Using A Layout
 
-In the File Based Routing setup the layout is located in `src/routes/__root.tsx`. Anything you add to the root route will appear in all the routes. The route content will appear in the JSX where you render `{children}` in the `shellComponent`.
+In the File Based Routing setup the layout is located in
+`src/routes/__root.tsx`. Anything you add to the root route will appear in all
+the routes. The route content will appear in the JSX where you render
+`{children}` in the `shellComponent`.
 
 Here is an example layout that includes a header:
 
@@ -110,7 +122,8 @@ More information on layouts can be found in the [Layouts documentation](https://
 
 ## Server Functions
 
-TanStack Start provides server functions that allow you to write server-side code that seamlessly integrates with your client components.
+TanStack Start provides server functions that allow you to write server-side
+code that seamlessly integrates with your client components.
 
 ```tsx
 import { createServerFn } from '@tanstack/react-start'
@@ -152,7 +165,10 @@ export const Route = createFileRoute('/api/hello')({
 
 ## Data Fetching
 
-There are multiple ways to fetch data in your application. You can use TanStack Query to fetch data from a server. But you can also use the `loader` functionality built into TanStack Router to load the data for a route before it's rendered.
+There are multiple ways to fetch data in your application. You can use TanStack
+Query to fetch data from a server. But you can also use the `loader`
+functionality built into TanStack Router to load the data for a route before
+it's rendered.
 
 For example:
 
@@ -179,14 +195,19 @@ function PeopleComponent() {
 }
 ```
 
-Loaders simplify your data fetching logic dramatically. Check out more information in the [Loader documentation](https://tanstack.com/router/latest/docs/framework/react/guide/data-loading#loader-parameters).
+Loaders simplify your data fetching logic dramatically. Check out more
+information in the
+[Loader documentation](https://tanstack.com/router/latest/docs/framework/react/guide/data-loading#loader-parameters).
 
 ## Demo files
 
-Files prefixed with `demo` can be safely deleted. They are there to provide a starting point for you to play around with the features you've installed.
+Files prefixed with `demo` can be safely deleted. They are there to provide a
+starting point for you to play around with the features you've installed.
 
 ## Learn More
 
-You can learn more about all of the offerings from TanStack in the [TanStack documentation](https://tanstack.com).
+You can learn more about all of the offerings from TanStack in the
+[TanStack documentation](https://tanstack.com).
 
-For TanStack Start specific documentation, visit [TanStack Start](https://tanstack.com/start).
+For TanStack Start specific documentation, visit
+[TanStack Start](https://tanstack.com/start).
