@@ -26,8 +26,11 @@ and fresh environment.
 
 - **Kubernetes** (On-prem, AKS, DOKS) — Deployed several projects to production
   and development environments.
+- **AI** - Use of orchestration tools and PR review tools for my own AI usage.
 - **IT Infrastructure / Cloud** — Azure, AWS, GCP, Digital Ocean, and
   on-premises.
+- **Virtualization and Containerization** - Cloud VMs, HyperV VMs, dockerfiles,
+  backup and snapshot management.
 - **CI/CD** (Azure DevOps, GitHub Actions) — Integrated builds for testing
   pull requests then deploying on merge.
 - **Next.js, TypeScript, React, Prisma** — Deployed a full-stack application
@@ -37,6 +40,10 @@ and fresh environment.
   software.
 - **Git** (Conventional Commits) — Atomic commits based on changes rather than
   line count.
+- **Observability** - Deployed and set up Loki, Alert Manager, Grafana and
+  Prometheous.
+- **ZTNA** - Deployed at work and for my Homelab, I have had experience with
+  Tailscale, Netbird and Pangolin.
 - **Unix-based Systems** — Daily usage in WSL, VMs, and bare metal.
 - Integrated RESTful APIs to support analysts' geospatial workflows.
 
