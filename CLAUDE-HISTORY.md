@@ -38,3 +38,20 @@ following:
 - Updated `src/routes/index.tsx`: imports `RESUME.md?raw`, parses with
   `marked`, renders via Tailwind Typography `prose` class.
 - Added `marked@18` dependency.
+
+---
+
+## 2026-12-27
+
+### Prompt
+
+> Fix all diagnostics from vtsls and any lint errors using eslint.
+
+### Response summary
+
+- Reinstalled the incomplete `typescript` package (missing `lib.*.d.ts`
+  files), which caused the false "cannot find global type" diagnostics.
+- Gave `LinkedInIcon` a default title, fixing Biome's `noSvgWithoutTitle`.
+- Applied Biome's safe fixes: `import type`, import order, and formatting.
+- Ran ESLint from outside the repository, as the project uses Biome. It
+  reported no errors, and no dependency was added.

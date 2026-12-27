@@ -1,7 +1,11 @@
-import { SiFiles, SiGithub, SiProtonmail } from '@icons-pack/react-simple-icons';
+import {
+	SiFiles,
+	SiGithub,
+	SiProtonmail,
+} from "@icons-pack/react-simple-icons";
 
-import { LinkedInIcon } from '#/components/icons/linkedin';
-import type { CustomIconType } from '#/types/icon';
+import { LinkedInIcon } from "#/components/icons/linkedin";
+import type { CustomIconType } from "#/types/icon";
 
 export type ContactLink = {
 	label: string;
