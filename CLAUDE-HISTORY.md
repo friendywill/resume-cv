@@ -339,3 +339,21 @@ following:
 
 - Added Docker and Hyper-V to the tech stack, and laid the logos out in a grid
   on desktop so that they stay at two rows.
+
+### Prompt
+
+> Let's add a quick animation when hovering over the contact links, where the
+> underline slides in from the left to the right on hover
+
+### Response summary
+
+- Replaced the contact links' underline with a line that slides in from the
+  left on hover and keyboard focus. It appears at once with reduced motion.
+
+### Prompt
+
+> commit this
+
+### Response summary
+
+- Committed the underline animation on `feat/contact-link-underline`.

@@ -89,7 +89,7 @@ export function CvHeader({ sections }: CvHeaderProps) {
 									<GlowIcon Icon={Icon} />
 									<span
 										data-glow
-										className={`${textGlow.text} decoration-accent underline-offset-4 group-hover:underline`}
+										className={`${textGlow.text} relative after:absolute after:inset-x-0 after:bottom-0 after:origin-left after:scale-x-0 after:border-b after:border-accent after:transition-transform after:duration-200 after:ease-out group-hover:after:scale-x-100 group-focus-visible:after:scale-x-100 motion-reduce:after:transition-none`}
 									>
 										{label}
 									</span>
