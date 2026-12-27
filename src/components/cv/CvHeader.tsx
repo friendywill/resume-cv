@@ -66,6 +66,13 @@ export function CvHeader({ sections }: CvHeaderProps) {
 				data-glow
 				className={`${glow.divider} relative mt-8 border-t border-border py-2 md:mt-10 lg:mt-auto lg:border-t-0 lg:py-0 lg:before:hidden`}
 			>
+        <p
+          aria-hidden="true"
+          data-glow="near"
+          className={`${textGlow.text} mb-3 w-fit text-sm font-semibold text-text-muted short:mb-2`}
+        >
+          Contact Details / Socials
+        </p>
 				<ul className="flex flex-col sm:flex-row sm:flex-wrap sm:gap-x-8 lg:flex-col">
 					{contactLinks.map(({ label, href, Icon }) => {
 						const isExternal = href.startsWith("http");
