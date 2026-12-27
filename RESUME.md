@@ -2,23 +2,30 @@
 
 ## Introduction
 
-Currently, I am an IT Support Officer and System Administrator at Geospatial
-Intelligence Pty Ltd, and I graduated with a Bachelor of Software Engineering
-and Bachelor of Business Informatics in June 2024.
+My passion for all things IT started from a young age; from setting up game
+servers, fixing everybody's IT issues, and creating some mischievous scripts;
+to making IT my career.
 
-I am a dedicated IT professional who enjoys new challenges. I particularly
-enjoy optimising approaches to said challenges, whether by researching others'
-approaches to similar problems, or — which I find the most fun — finding new
-and creative ways to overcome problems.
+Currently, I am working at Geospatial Intelligence Pty Ltd, and I graduated
+with a Bachelor of Software Engineering and Bachelor of Business Informatics in
+June 2024.
 
-I have been working at GI for nearly 4 years, and I am looking for a change
+My current role requires me to wear a lot of hats, and many of my
+responsibilities have evolved over time, which now include:
+
+- Managing our cloud infrastructure and Kubernetes manifests for our SaaS apps,
+- software engineering for Geospatial software,
+- creating and monitoring Azure DevOps pipelines, and;
+- many other IT infrastructure responsibilities.
+
+I have been working at GI for nearly 5 years, and I am looking for a change
 that will allow me to contribute my experience, skills, and knowledge in a new
 and fresh environment.
 
 ### Skills
 
-- **Kubernetes** (On-prem, AKS) — Deployed several projects to production and
-  development environments.
+- **Kubernetes** (On-prem, AKS, DOKS) — Deployed several projects to production
+  and development environments.
 - **IT Infrastructure / Cloud** — Azure, AWS, GCP, Digital Ocean, and
   on-premises.
 - **CI/CD** (Azure DevOps, GitHub Actions) — Integrated builds for testing
@@ -26,12 +33,11 @@ and fresh environment.
 - **Next.js, TypeScript, React, Prisma** — Deployed a full-stack application
   for Her Kitchen Table:
   [read the article](https://region.com.au/automating-the-kitchen-her-kitchen-table-gets-a-tech-upgrade/789972/).
-- **C++, Java, C#** — Experience modifying geospatial and other software.
+- **C++, Java, C#, Python** — Experience modifying geospatial and other
+  software.
 - **Git** (Conventional Commits) — Atomic commits based on changes rather than
   line count.
 - **Unix-based Systems** — Daily usage in WSL, VMs, and bare metal.
-- **Python** — Learned and tested multiple OOP design patterns to build
-  geospatial software.
 - Integrated RESTful APIs to support analysts' geospatial workflows.
 
 ## Qualifications
@@ -40,27 +46,51 @@ and fresh environment.
 - [Bachelor of Business Informatics](https://www.myequals.net/sharelink/2a194e45-3b00-4d4a-b930-68c4f6c8187f/34950bfa-7cc6-4d93-9157-fcb5f8708e79)
 - [NSW TAFE — Statement of Attainment III in Information and Digital
   Technology](/tafe-cert.pdf)
-- Australian Citizen
+
+- Australian Citizen; able to attain clearance
 
 ## Work Experience
 
 ### Geospatial Intelligence Pty Ltd — September 2022–Present
 
 - Kubernetes
+- Software Engineering
 - Azure DevOps
 - Server Infrastructure: Maintenance, repair, deployment, and documentation.
 - Scripting
 - Networking
 
-### KFC Restaurant Belconnen — 2021–2022
-
-#### Shift Supervisor
-
-- Leadership role
-- Administration
-
 ## Volunteering
 
 - Assisted organising ANZAC Day events
+- Church morning tea team
 - Raised money for the local art centre through event management
 - Volunteered for Student Representative Council organised events
+
+## More About Myself
+
+I am from the small town of Cootamundra on a small farm. Outside of technology,
+I grew up loving the country lifestyle, spending time with family and
+friends, and piano/music.
+
+I have a large family, 4 brothers, 1 sister, 4 nieces, and 7 nephews.
+
+From 2020, I moved to Canberra to study at UC, which turned out mostly to be
+remote due to COVID.
+
+In 2022, I got my first job in my career at GI.
+
+2024 I graduated from UC.
+
+2025 I bought a townhouse in Canberra.
+
+2026 I proposed to my now fiancée.
+
+I am a dog Dad to two Jack Russell Terriers, alongside the dog Mum (fiancée).
+One is named Crumpet who is three years old, and the other is Petal who is
+7 years old. Both are certainly unique in there own ways, but they both get
+unbelievably and almost unnecessarily energetic about treats, walks, pats,
+other dogs, and other people.
+
+For sport, I am not into it these days, but I used to play rugby union, tennis,
+a small amount of soccer, and a very small amount of cricket.

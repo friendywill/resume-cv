@@ -1,7 +1,7 @@
 // Icon-free so that the build-time PDF generator can import it without React.
 export const resumeName = "William Friend";
 export const resumeTitle =
-	"IT Support Officer & System Administrator | Software Engineer";
+	"DevOps Engieer | Systems Administrator | Software Engineer";
 
 // PDF readers cannot resolve site-relative links, so the PDF makes them
 // absolute using this origin. The website itself keeps using local routes.
