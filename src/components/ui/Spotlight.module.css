@@ -1,0 +1,22 @@
+.spotlight {
+	position: fixed;
+	inset: 0;
+	pointer-events: none;
+	background: radial-gradient(
+		600px at var(--spotlight-x, 50%) var(--spotlight-y, 50%),
+		var(--spotlight-color),
+		transparent 80%
+	);
+	opacity: 0;
+	transition: opacity 300ms;
+}
+
+.spotlight[data-active] {
+	opacity: 1;
+}
+
+@media print {
+	.spotlight {
+		display: none;
+	}
+}

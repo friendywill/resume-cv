@@ -1,0 +1,105 @@
+/*
+ * A smaller version of the page spotlight, shown inside a button or menu
+ * entry while the mouse is over it. trackGlow publishes the mouse position.
+ */
+.glow {
+	position: relative;
+	isolation: isolate;
+}
+
+.glow::before {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: -1;
+	border-radius: inherit;
+	background: radial-gradient(
+		var(--glow-size, 280px) at var(--glow-x, 50%) var(--glow-y, 50%),
+		var(--glow-color),
+		transparent
+	);
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 200ms;
+}
+
+.button {
+	--glow-size: 120px;
+}
+
+.button::before {
+	inset: -1px;
+}
+
+.primaryButton {
+	--glow-color: var(--on-accent-glow-background);
+	--text-glow-color: var(--on-accent-glow-color);
+	--icon-color: var(--color-on-accent);
+	--icon-glow-color: var(--on-accent-glow-color);
+}
+
+/*
+ * A glow along the left border that only follows the mouse vertically: the
+ * gradient runs down the line, so it never uses the horizontal position.
+ */
+.rail {
+	position: relative;
+}
+
+.rail::after {
+	content: "";
+	position: absolute;
+	inset: 0 auto 0 -1px;
+	z-index: 1;
+	width: 2px;
+	background: linear-gradient(
+		transparent calc(var(--glow-y, 50%) - 4rem),
+		var(--rail-glow-color) var(--glow-y, 50%),
+		transparent calc(var(--glow-y, 50%) + 4rem)
+	);
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 200ms;
+}
+
+/*
+ * A glow along a horizontal border. It lights up as the mouse gets near, from
+ * either side, since the line itself is too thin to hover. The element must be
+ * positioned.
+ */
+.divider::before,
+.dividerBottom::before {
+	content: "";
+	position: absolute;
+	inset: -1px 0 auto;
+	height: 1px;
+	background: radial-gradient(
+		circle 10rem at var(--glow-x, 50%) var(--glow-y, 50%),
+		var(--rail-glow-color),
+		transparent
+	);
+	opacity: 0;
+	pointer-events: none;
+	transition: opacity 200ms;
+}
+
+/* The gradient is as tall as the element so that the mouse position fits. */
+.dividerBottom::before {
+	inset: 0 0 -1px;
+	height: auto;
+	clip-path: inset(calc(100% - 1px) 0 0);
+}
+
+/* The first section has no border. */
+section.divider:first-child::before {
+	display: none;
+}
+
+@media (hover: hover) {
+	:hover > .divider::before,
+	:hover > .dividerBottom::before,
+	.glow:hover::before,
+	.rail:hover::after {
+		opacity: 1;
+	}
+}

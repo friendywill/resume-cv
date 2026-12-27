@@ -1,0 +1,12 @@
+.glow,
+.base {
+	stop-color: var(--icon-color, var(--color-accent));
+	transition: stop-color 200ms ease-out;
+}
+
+@media (hover: hover) {
+	:is(a, button):hover .glow,
+	[data-near] .glow {
+		stop-color: var(--icon-glow-color);
+	}
+}

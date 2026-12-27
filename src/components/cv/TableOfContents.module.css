@@ -1,0 +1,25 @@
+.entry {
+	transition:
+		color 150ms,
+		background-color 150ms,
+		border-color 150ms,
+		border-radius 200ms ease-out;
+}
+
+/*
+ * Squares the corners where the current entry meets a hovered neighbour, so
+ * that the two highlights join into one shape.
+ */
+@media (hover: hover) {
+	/* The lower of the two entries. */
+	li:has(> .entry[aria-current]) + li > .entry:hover,
+	li:has(> .entry:hover) + li > .entry[aria-current] {
+		border-top-right-radius: 0;
+	}
+
+	/* The upper of the two entries. */
+	li:has(+ li > .entry[aria-current]) > .entry:hover,
+	li:has(+ li > .entry:hover) > .entry[aria-current] {
+		border-bottom-right-radius: 0;
+	}
+}

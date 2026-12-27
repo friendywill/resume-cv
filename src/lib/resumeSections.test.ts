@@ -9,8 +9,8 @@ describe("parseResumeSections", () => {
 		);
 
 		expect(sections).toEqual([
-			{ title: "A", html: "<p>one</p>\n" },
-			{ title: "B", html: "<p>two</p>\n" },
+			{ id: "a", title: "A", html: "<p>one</p>\n" },
+			{ id: "b", title: "B", html: "<p>two</p>\n" },
 		]);
 	});
 
@@ -23,8 +23,16 @@ describe("parseResumeSections", () => {
 
 	it("keeps content that comes before the first heading", () => {
 		expect(parseResumeSections("# Name\n\nhello\n\n## A")).toEqual([
-			{ title: null, html: "<p>hello</p>\n" },
-			{ title: "A", html: "" },
+			{ id: "section", title: null, html: "<p>hello</p>\n" },
+			{ id: "a", title: "A", html: "" },
 		]);
+	});
+
+	it("gives repeated headings different ids", () => {
+		const ids = parseResumeSections("## Work Life\n\n## Work Life").map(
+			({ id }) => id,
+		);
+
+		expect(ids).toEqual(["work-life", "work-life-2"]);
 	});
 });

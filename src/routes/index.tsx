@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { CvHeader } from "#/components/cv/CvHeader";
 import { CvSection } from "#/components/cv/CvSection";
+import { Spotlight } from "#/components/ui/Spotlight";
 import { parseResumeSections } from "#/lib/resumeSections";
 import resumeRaw from "../../RESUME.md?raw";
 
@@ -13,12 +14,15 @@ export const Route = createFileRoute("/")({
 function CvPage() {
 	return (
 		<>
-			<CvHeader />
-			<main className="mx-auto max-w-5xl px-6 pb-12">
-				{sections.map((section) => (
-					<CvSection key={section.title} section={section} />
-				))}
-			</main>
+			<Spotlight />
+			<div className="relative mx-auto max-w-6xl px-6 md:px-12 lg:grid lg:grid-cols-[2fr_3fr] lg:gap-16">
+				<CvHeader sections={sections} />
+				<main className="min-w-0 pb-12 lg:py-20">
+					{sections.map((section) => (
+						<CvSection key={section.id} section={section} />
+					))}
+				</main>
+			</div>
 		</>
 	);
 }

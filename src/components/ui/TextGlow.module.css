@@ -1,0 +1,84 @@
+/*
+ * Tints the letters nearest the mouse. trackGlow publishes its position, and
+ * marks text with data-near shortly before the mouse reaches it.
+ */
+@property --text-glow-size {
+	syntax: "<length>";
+	inherits: true;
+	initial-value: 0px;
+}
+
+/* Forced colours replace text colours, which would hide the gradient text. */
+@media (hover: hover) and (forced-colors: none) {
+	/*
+	 * For single pieces of text: paints the letters with a gradient that fades
+	 * from the glow colour to the text's own colour.
+	 */
+	.text {
+		transition: --text-glow-size 200ms ease-out;
+	}
+
+	.text[data-near],
+	[data-near] > .text,
+	.group:hover .text {
+		--text-glow-size: 150px;
+		background: radial-gradient(
+				circle at var(--glow-x, 50%) var(--glow-y, 50%),
+				var(--text-glow-color),
+				currentcolor var(--text-glow-size)
+			)
+			text;
+		-webkit-text-fill-color: transparent;
+	}
+
+	/* The current menu entry has a tinted background, so it needs contrast. */
+	.group[aria-current] {
+		--text-glow-color: color-mix(
+			in srgb,
+			var(--color-accent) 60%,
+			var(--color-text)
+		);
+	}
+
+	/*
+	 * For the resume, which scrolls and mixes colours: blends a tint over the
+	 * normally painted text. The blend mode leaves the background unchanged, and
+	 * the text stays visible whatever happens to the tint.
+	 */
+	.content :where(h2, h3, h4, li, p:not(li > p)) {
+		position: relative;
+	}
+
+	.content :where(h2, h3, h4, li, p:not(li > p))::after {
+		content: "";
+		position: absolute;
+		inset: 0;
+		background: radial-gradient(
+			circle at var(--glow-x, 50%) var(--glow-y, 50%),
+			var(--text-blend-color),
+			var(--text-blend-neutral) 200px
+		);
+		mix-blend-mode: var(--text-blend-mode);
+		opacity: 0;
+		pointer-events: none;
+		transition: opacity 200ms ease-out;
+	}
+
+	.content :where(h2, h3, h4, li, p:not(li > p))[data-near]::after {
+		opacity: 1;
+	}
+
+	/*
+	 * Links already have the colour of the tint, so it would not show on them.
+	 * They are kept above it and change colour as a whole.
+	 */
+	.content a {
+		position: relative;
+		z-index: 1;
+		transition: color 200ms ease-out;
+	}
+
+	.content :where(h2, h3, h4, li, p)[data-near] a {
+		color: var(--color-accent-hover);
+	}
+}

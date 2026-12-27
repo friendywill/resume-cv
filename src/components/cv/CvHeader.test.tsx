@@ -6,7 +6,7 @@ import { CvHeader } from "./CvHeader";
 
 describe("CvHeader", () => {
 	beforeEach(() => {
-		render(<CvHeader />);
+		render(<CvHeader sections={[{ id: "work", title: "Work", html: "" }]} />);
 	});
 	afterEach(cleanup);
 
@@ -24,5 +24,12 @@ describe("CvHeader", () => {
 		const link = screen.getByRole("link", { name: "github.com/friendywill" });
 
 		expect(link.hasAttribute("download")).toBe(false);
+	});
+
+	it("links to sections and marks the current one", () => {
+		const link = screen.getByRole("link", { name: "Work" });
+
+		expect(link.getAttribute("href")).toBe("#work");
+		expect(link.getAttribute("aria-current")).toBe("location");
 	});
 });
