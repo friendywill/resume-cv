@@ -67,7 +67,7 @@ and fresh environment.
 - Raised money for the local art centre through event management
 - Volunteered for Student Representative Council organised events
 
-## More About Myself
+## Personal Facts About Myself
 
 I am from the small town of Cootamundra on a small farm. Outside of technology,
 I grew up loving the country lifestyle, spending time with family and
