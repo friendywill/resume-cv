@@ -3,29 +3,36 @@
 ## Summary
 
 Currently working at Geospatial Intelligence with 4+ years running Kubernetes,
-cloud infrastructure, and developing software and CI/CD for geospatial SaaS.
+managing cloud infrastructure, developing software and managing CI/CD for
+geospatial SaaS.
 Australian citizen, eligible for security clearance.
 
 ## Portfolio
 
 - [Atlas | Aircraft Tracking for Analysts](https://lnkd.in/p/gGSqyq_F)
-  Extended data generation and ingestion code,
-  significantly improved data processing to keep up with approximately 4 000
-  messages per second through optimisation, and
-  developed almost all of the infrastructure stack, including networking,
-  observability, and more.
+  Aircraft tracking web app designed for analysts.
+  For this project, I worked on data generation and ingestion code,
+  significantly improving data processing to keep up with approximately 4 000
+  messages per second, and developed almost all of the infrastructure stack,
+  including networking, observability, and more.
 - [Osprey | GeoAI](https://geoint.global/osprey/)
-  Responsible for bug fixes (including fixing the pipeline for image
+  Extracts features from geospatial imagery and outputs them as GIS vector
+  data.
+  I was responsible for bug fixes (including fixing the pipeline for image
   processing, refactoring code to allow for better extensibility) and for the
   infrastructure.
 - [Mercury | OSINT](https://geoint.global/mercury/)
-  Responsible for bug fixes (including repairing scrapers and fixing
+  Mercury is a backend for other services, allowing gathering of Open-Source
+  Intelligence (OSINT) with geospatial context.
+  My involvement included bug fixes (including repairing scrapers and fixing
   data store issues) and infrastructure.
 - [Kitchen Management System Demonstration | Her Kitchen Table](https://www.youtube.com/watch?v=1-z9E3pRedA)
   This was a group University project, in which we provided a new system to
   mitigate bottlenecks in Her Kitchen Table's processes, which mostly boiled
   down to automating requests for volunteers based on certain attributes of the
   volunteers, such as cuisine speciality, and availability.
+  My involvement included developing many of the features, taking
+  responsibility for project management, and looking after the infrastructure.
   [Read more about it in the article from region.com.au](https://region.com.au/automating-the-kitchen-her-kitchen-table-gets-a-tech-upgrade/789972/).
 
 ## Experience
@@ -36,7 +43,7 @@ Australian citizen, eligible for security clearance.
   and development environments.
 - **IT Infrastructure / Cloud** — Azure, AWS, GCP, DigitalOcean, and
   on-premises.
-- **Virtualisation and Containerisation** — Cloud VMs, Hyper-V VMs,
+- **Virtualisation  Containerisation** — Cloud VMs, Hyper-V VMs,
   Dockerfiles, backup and snapshot management.
 - **CI/CD** (Azure DevOps, GitHub Actions) — Integrated builds for testing
   pull requests then deploying on merge.
@@ -45,20 +52,26 @@ Australian citizen, eligible for security clearance.
 - **ZTNA** - Deployed at work and for my homelab, I have had experience with
   Tailscale, NetBird and Pangolin.
 - **Unix-based Systems** — Daily usage in WSL, VMs, and bare metal.
+- **Python** — Extended and developed geospatial software
+- **Next.js, TypeScript, React, Prisma** — Developed features for geospatial
+  software.
 - Integrated RESTful APIs to support analysts' geospatial workflows.
 
+## Qualifications
+
 ### University of Canberra, 2020-2024
+
+[Bachelor of Software Engineering](https://www.myequals.net/sharelink/5152e287-1302-4e5a-9c8b-339b0cd7731a/b3867aec-cbe6-4ed6-ac4e-d9145bd10a5e)
+[Bachelor of Business Informatics](https://www.myequals.net/sharelink/2a194e45-3b00-4d4a-b930-68c4f6c8187f/34950bfa-7cc6-4d93-9157-fcb5f8708e79)
 
 - **Next.js, TypeScript, React, Prisma** — Deployed a full-stack kitchen
   management system for Her Kitchen Table.
 - **C++, Java, C#, Python** — Completed assignments and projects using these
   languages.
 
-## Qualifications
+### Other Qualifications
 
-- [Bachelor of Software Engineering](https://www.myequals.net/sharelink/5152e287-1302-4e5a-9c8b-339b0cd7731a/b3867aec-cbe6-4ed6-ac4e-d9145bd10a5e)
-- [Bachelor of Business Informatics](https://www.myequals.net/sharelink/2a194e45-3b00-4d4a-b930-68c4f6c8187f/34950bfa-7cc6-4d93-9157-fcb5f8708e79)
-- [NSW TAFE — Statement of Attainment III in Information and Digital
+[NSW TAFE — Statement of Attainment III in Information and Digital
   Technology](/tafe-cert.pdf)
 
 ## Volunteering
