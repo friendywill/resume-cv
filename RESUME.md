@@ -22,7 +22,22 @@ I have been working at GI for nearly 5 years, and I am looking for a change
 that will allow me to contribute my experience, skills, and knowledge in a new
 and fresh environment.
 
-### Skills
+## Portfolio
+
+- [Atlas | Aircraft Tracking for Analysts](https://lnkd.in/p/gGSqyq_F)
+  I helped develop and create some data points, significantly improved
+  data processing to keep up with approximately 4 000 messages per second, and
+  I am responsible most of the infrastructure stack, including networking,
+  observability, and more.
+- [Osprey - GeoAI](https://geoint.global/osprey/)
+  Responsible for many bug fixes, refactoring code, and for the infrastructure.
+- [Mercury - OSINT](https://geoint.global/mercury/)
+  Responsible for bug fixes and infrastructure.
+- [Kitchen Management System Demonstration | Her Kitchen Table - YouTube](https://www.youtube.com/watch?v=1-z9E3pRedA)
+  My involvement in this project was 30% development, 15% project admin, 10%
+  QA, and 25% supporting infrastructure and 20% project management.
+
+## Skills
 
 - **Kubernetes** (On-prem, AKS, DOKS) — Deployed several projects to production
   and development environments.
