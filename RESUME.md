@@ -83,17 +83,11 @@ Australian citizen, eligible for security clearance.
 
 ## Personal Facts About Myself
 
-I have a large family, 4 brothers, 1 sister, 4 nieces, and 7 nephews.
-
-I own two Jack Russell Terriers.
-
-From 2020, I moved to Canberra to study at UC, which turned out mostly to be
-remote due to COVID.
-
-In 2022, I got my first job in my career at GI.
-
-2024 I graduated from UC.
-
-2025 I bought a townhouse in Canberra.
-
-2026 I proposed to my now fiancée.
+- I have a large family, 4 brothers, 1 sister, 4 nieces, and 7 nephews.
+- I own two Jack Russell Terriers.
+- From 2020, I moved to Canberra to study at UC, which turned out mostly to be
+- remote due to COVID.
+- In 2022, I got my first job in my career at GI.
+- 2024 I graduated from UC.
+- 2025 I bought a townhouse in Canberra.
+- 2026 I proposed to my now fiancée.
