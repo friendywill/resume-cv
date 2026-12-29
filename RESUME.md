@@ -73,10 +73,3 @@ Australian citizen, eligible for security clearance.
 
 [NSW TAFE — Statement of Attainment III in Information and Digital
   Technology](/tafe-cert.pdf)
-
-## Volunteering
-
-- Assisted organising ANZAC Day events
-- Church morning tea team
-- Raised money for the local art centre through event management
-- Volunteered for Student Representative Council organised events
