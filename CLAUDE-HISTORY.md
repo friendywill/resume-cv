@@ -357,3 +357,12 @@ following:
 ### Response summary
 
 - Committed the underline animation on `feat/contact-link-underline`.
+
+### Prompt
+
+> Make it so that the downloaded files are named Resume, William Friend
+
+### Response summary
+
+- Named the downloads `Resume, William Friend.pdf` and
+  `Resume, William Friend.md`. Their URLs are unchanged.

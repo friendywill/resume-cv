@@ -12,13 +12,13 @@ describe("CvHeader", () => {
 	afterEach(cleanup);
 
 	it.each([
-		["Download PDF", "/resume.pdf"],
-		["Download Markdown", "/RESUME.md"],
-	])("offers %s as a download", (name, href) => {
+		["Download PDF", "/resume.pdf", "Resume, William Friend.pdf"],
+		["Download Markdown", "/RESUME.md", "Resume, William Friend.md"],
+	])("offers %s as a download", (name, href, fileName) => {
 		const link = screen.getByRole("link", { name });
 
 		expect(link.getAttribute("href")).toBe(href);
-		expect(link.hasAttribute("download")).toBe(true);
+		expect(link.getAttribute("download")).toBe(fileName);
 	});
 
 	it("does not download contact links", () => {

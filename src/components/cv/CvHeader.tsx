@@ -36,9 +36,9 @@ export function CvHeader({ sections }: CvHeaderProps) {
 				</div>
 				<div className="flex shrink-0 gap-3">
 					<a
-						href={downloads.pdf}
+						href={downloads.pdf.href}
 						data-glow
-						download
+						download={downloads.pdf.fileName}
 						className={`${buttonClass} ${glow.primaryButton} border-accent bg-accent text-on-accent hover:border-accent-hover hover:bg-accent-hover`}
 					>
 						<GlowIcon Icon={DownloadIcon} />
@@ -47,9 +47,9 @@ export function CvHeader({ sections }: CvHeaderProps) {
 						</span>
 					</a>
 					<a
-						href={downloads.markdown}
+						href={downloads.markdown.href}
 						data-glow
-						download
+						download={downloads.markdown.fileName}
 						aria-label="Download Markdown"
 						className={`${buttonClass} border-control hover:border-accent`}
 					>

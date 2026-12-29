@@ -1,7 +1,7 @@
 import { SiGithub, SiProtonmail } from "@icons-pack/react-simple-icons";
 
 import { LinkedInIcon } from "#/components/icons/linkedin";
-import { email, github, linkedIn } from "#/lib/contact";
+import { email, github, linkedIn, resumeName } from "#/lib/contact";
 import type { CustomIconType } from "#/types/icon";
 
 export { resumeName, resumeTitle } from "#/lib/contact";
@@ -18,7 +18,9 @@ export const contactLinks: ContactLink[] = [
 	{ ...linkedIn, Icon: LinkedInIcon },
 ];
 
+const downloadName = `Resume, ${resumeName}`;
+
 export const downloads = {
-	pdf: "/resume.pdf",
-	markdown: "/RESUME.md",
+	pdf: { href: "/resume.pdf", fileName: `${downloadName}.pdf` },
+	markdown: { href: "/RESUME.md", fileName: `${downloadName}.md` },
 };
