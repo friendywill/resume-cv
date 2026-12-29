@@ -5,7 +5,7 @@
 Currently working at Geospatial Intelligence with 4+ years running Kubernetes,
 managing cloud infrastructure, developing software and managing CI/CD for
 geospatial SaaS.
-Australian citizen, eligible for security clearance.
+Canberra based Australian citizen, eligible for security clearance.
 
 ## Portfolio
 
