@@ -19,7 +19,7 @@ function CvPage() {
 			<MobileContents sections={sections} />
 			<div className="relative mx-auto max-w-6xl px-6 md:px-12 lg:grid lg:grid-cols-[2fr_3fr] lg:gap-16">
 				<CvHeader sections={sections} />
-				<main className="min-w-0 pb-12 lg:py-20 short:py-6">
+				<main className="min-w-0 pb-12 lg:py-20 short:pt-12 short:pb-6">
 					{sections.map((section) => (
 						<CvSection key={section.id} section={section} />
 					))}

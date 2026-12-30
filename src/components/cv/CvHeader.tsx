@@ -17,7 +17,7 @@ export function CvHeader({ sections }: CvHeaderProps) {
 	return (
 		<header
 			data-glow
-			className={`${glow.dividerBottom} no-print relative border-b border-border pt-20 lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:gap-8 lg:overflow-y-auto lg:border-b-0 lg:-mx-3 lg:px-3 lg:py-20 lg:before:hidden short:gap-5 short:py-6`}
+			className={`${glow.dividerBottom} no-print relative border-b border-border pt-20 lg:sticky lg:top-0 lg:flex lg:h-screen lg:flex-col lg:gap-8 lg:overflow-y-auto lg:border-b-0 lg:-mx-3 lg:px-3 lg:py-20 lg:before:hidden short:gap-5 short:pt-12 short:pb-6`}
 		>
 			<div className="flex flex-col gap-8 md:flex-row md:items-end md:justify-between lg:flex-col lg:items-start short:gap-5">
 				<div>

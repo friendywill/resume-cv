@@ -15,7 +15,7 @@ export function CvSection({ section }: CvSectionProps) {
 			data-glow
 			data-glow-content
 			aria-labelledby={section.title ? headingId : undefined}
-			className={`${textGlow.content} ${glow.divider} relative scroll-mt-10 border-t border-border py-10 first:border-t-0 md:py-14 lg:scroll-mt-6 lg:first:pt-0`}
+			className={`${textGlow.content} ${glow.divider} relative scroll-mt-10 border-t border-border py-10 first:border-t-0 md:py-14 lg:scroll-mt-6 lg:first:pt-0 short:first:scroll-mt-12`}
 		>
 			{section.title && (
 				<h2

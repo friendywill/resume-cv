@@ -366,3 +366,21 @@ following:
 
 - Named the downloads `Resume, William Friend.pdf` and
   `Resume, William Friend.md`. Their URLs are unchanged.
+
+### Prompt
+
+> Let's add a bit of padding to the top of the page, the summary title and
+> William Friend title is too close to the top
+
+### Response summary
+
+- Doubled the top padding of both columns from 24px to 48px on short desktop
+  windows. Taller windows already had 80px.
+
+### Prompt
+
+> yep that's fine commit it
+
+### Response summary
+
+- Committed the top padding change on `fix/top-padding`.
